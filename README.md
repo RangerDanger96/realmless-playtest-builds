@@ -1,17 +1,22 @@
-# Realmless — Alpha Builds
+# Realmless — Public Alpha
 
-This public repository hosts **compiled Windows game releases** for the Realmless alpha launcher.
+**Realmless v0.1.0-alpha** is available as a Windows playtest build.
 
-## Players
+## Install and play
 
-Download the latest Realmless Launcher from the developer. The launcher checks this repository for new game releases and downloads the latest Windows build. No GitHub account is required.
+1. Open the [latest Realmless release](../../releases/tag/v0.1.0-alpha).
+2. Download `RealmlessLauncher-Portable.zip`, extract it, and run `RealmlessLauncher.exe`.
+3. The launcher checks this repository for game updates. Click **INSTALL / UPDATE** and then **PLAY REALMLESS**.
+4. When the developer publishes a new release, reopen the launcher and install the new version.
 
-## Releases
+**No GitHub login or Unity Editor is required for players.** The first game download is approximately 967 MiB. Extracted game files require additional disk space.
 
-Game builds are published under [Releases](../../releases). Each release must include an asset named exactly `Realmless-Windows.zip`, containing `ElvesVsOrcs.exe` (or `Realmless.exe`) plus its corresponding Unity game data at the archive root.
+The launcher currently updates the game, not its own executable. For launcher updates, download a fresh launcher ZIP from a newer release.
 
 ## Developer notes
 
-This repository is for **compiled build packages only**. Do not commit the Unity project, raw Synty asset packs, source textures/models, API keys, authentication credentials, or generated intermediates here. Keep development sources in a separate private repository.
+The compiled Windows game asset must be named exactly `Realmless-Windows.zip`, with the executable and game data at the archive root. Each new game update needs a fresh GitHub release tag.
 
-Current status: the first game release has not yet been published.
+This public repository is for **compiled builds only**. Do not commit the Unity project, raw Synty asset packs, source textures/models, `.unitypackage` archives, API keys, or credentials. Keep development sources private.
+
+The game is an alpha and online multiplayer is not yet validated for all networking scenarios. Please report issues to the developer.
